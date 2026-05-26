@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WriteWise - Assistente de Redação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div>
+        <header class="header">
+            <div class="shimmer"></div>
+            <h1 class="header-title">
+                <span class="write">Write</span><span class="wise">Wise</span>
+            </h1>
+            <div class="header-divider"></div>
+        </header>
+
+        <main class="main-container">
+            
+            <p class="header-subtitle" style="text-align: center; margin-bottom: 2rem;">
+                Sua redação com inteligência artificial
+            </p>
+
+            <div class="modos-container">
+                <button class="modo-card" data-modo="ajudar" id="btn-modo-ajudar">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>📝 Quero Ajuda</h3>
+                    <p>Sugira temas, estrutura e repertório</p>
+                </button>
+                
+                <button class="modo-card" data-modo="corrigir" id="btn-modo-corrigir">
+                    <i class="fas fa-check-double"></i>
+                    <h3>🔍 Corrigir Redação</h3>
+                    <p>Avalie sua redação com notas</p>
+                </button>
+                
+                <button class="modo-card" data-modo="ambos" id="btn-modo-ambos">
+                    <i class="fas fa-star"></i>
+                    <h3>⭐ Completo</h3>
+                    <p>Ajuda + Correção no mesmo fluxo</p>
+                </button>
+            </div>
+
+            <div class="genero-container">
+                <label class="genero-label">
+                    <i class="fas fa-tag"></i> Escolha o gênero textual:
+                </label>
+                <select id="genero-select" class="genero-select">
+                    <option value="dissertacao_argumentativa">📄 Dissertação Argumentativa (ENEM)</option>
+                    <option value="carta_aberta">✉️ Carta Aberta</option>
+                    <option value="artigo_opiniao">📰 Artigo de Opinião</option>
+                    <option value="narrativa">📖 Narrativa</option>
+                    <option value="descricao">🖌️ Descrição</option>
+                    <option value="conto">📚 Conto</option>
+                    <option value="cronica">📝 Crônica</option>
+                </select>
+            </div>
+
+            <div class="conteudo-card" id="conteudo-card">
+                </div>
+
+            <div id="error-message" class="hidden error-message"></div>
+
+            <div id="resultado-container" class="hidden resultado-container">
+                </div>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>
+                <i class="fas fa-feather-alt"></i>
+                WriteWise · Redação com Google Gemini
+            </p>
+            <p>
+                ⚠️ A IA pode cometer erros. Use as sugestões como base.
+            </p>
+            <div class="writewise-signature">✍️ Write with wisdom</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
